@@ -1,0 +1,21 @@
+diff -urN a/tox.ini b/tox.ini
+--- a/tox.ini	2026-12-19 11:18:44.620813663 -0800
++++ b/tox.ini	2026-12-19 11:19:32.950590911 -0800
+@@ -1,6 +1,6 @@
+ [pytest]
+ minversion = 3.0
+-addopts = -ra --cov=notmuch2 --cov=tests
++addopts = -ra
+ 
+ [tox]
+ envlist = py35,py36,py37,py38,pypy35,pypy36
+@@ -9,8 +9,7 @@
+ deps =
+      cffi
+      pytest
+-     pytest-cov
+-commands = pytest --cov={envsitepackagesdir}/notmuch2 {posargs}
++commands = pytest {posargs}
+ 
+ [testenv:pypy35]
+ basepython = pypy3.5
