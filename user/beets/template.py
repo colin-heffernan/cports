@@ -1,5 +1,5 @@
 pkgname = "beets"
-pkgver = "2.14.1"
+pkgver = "2.15.0"
 pkgrel = 0
 build_style = "python_pep517"
 make_check_args = [
@@ -65,7 +65,7 @@ pkgdesc = "CLI media library management"
 license = "MIT"
 url = "https://beets.io"
 source = f"$(PYPI_SITE)/b/beets/beets-{pkgver}.tar.gz"
-sha256 = "b25dc7bf8ed093d8b6e043e88013736902c1082c958b81a598af5db5275539a5"
+sha256 = "667ef8da61e2ca3c61ecfeac7bed6312d1576449f5c984f2156fbc3586202f32"
 
 
 def init_check(self):
